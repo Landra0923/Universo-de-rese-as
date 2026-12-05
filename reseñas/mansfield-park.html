@@ -210,88 +210,121 @@
           </div>
         </section>
 
-        <!-- Galería de Personajes Secundarios -->
+        <!-- Galería de Personajes Secundarios (Tarjetas Interactivas) -->
         <section class="review-section secondary-characters-section">
           <h2>Galería de Personajes</h2>
           
           <div class="characters-grid">
-            <div class="character-card">
+            <div class="character-card" role="button" tabindex="0" data-template="review-henry" aria-label="Leer reseña de Henry Crawford">
               <div class="char-avatar-wrapper">
                 <img src="../img/henry-crawford.jpg" alt="Henry Crawford" class="char-avatar">
               </div>
               <div class="char-info">
                 <h4>Henry Crawford</h4>
                 <p class="char-role">El seductor voluble</p>
-                <p class="char-desc">[Reseña/opinión sobre Henry...]</p>
+                <span class="read-review-cue">Leer reseña →</span>
               </div>
             </div>
 
-            <div class="character-card">
+            <div class="character-card" role="button" tabindex="0" data-template="review-mary" aria-label="Leer reseña de Mary Crawford">
               <div class="char-avatar-wrapper">
                 <img src="../img/mary-crawford.jpg" alt="Mary Crawford" class="char-avatar">
               </div>
               <div class="char-info">
                 <h4>Mary Crawford</h4>
                 <p class="char-role">La joven mundana y ambiciosa</p>
-                <p class="char-desc">[Reseña/opinión sobre Mary...]</p>
+                <span class="read-review-cue">Leer reseña →</span>
               </div>
             </div>
 
-            <div class="character-card">
+            <div class="character-card" role="button" tabindex="0" data-template="review-sir-thomas" aria-label="Leer reseña de Sir Thomas Bertram">
               <div class="char-avatar-wrapper">
                 <img src="../img/sir-thomas.jpg" alt="Sir Thomas Bertram" class="char-avatar">
               </div>
               <div class="char-info">
                 <h4>Sir Thomas Bertram</h4>
                 <p class="char-role">El patriarca de Mansfield</p>
-                <p class="char-desc">[Reseña/opinión sobre Sir Thomas...]</p>
+                <span class="read-review-cue">Leer reseña →</span>
               </div>
             </div>
 
-            <div class="character-card">
+            <div class="character-card" role="button" tabindex="0" data-template="review-lady-bertram" aria-label="Leer reseña de Lady Bertram">
               <div class="char-avatar-wrapper">
                 <img src="../img/lady-bertram.jpg" alt="Lady Bertram" class="char-avatar">
               </div>
               <div class="char-info">
                 <h4>Lady Bertram</h4>
                 <p class="char-role">La tía apática e indolente</p>
-                <p class="char-desc">[Reseña/opinión sobre Lady Bertram...]</p>
+                <span class="read-review-cue">Leer reseña →</span>
               </div>
             </div>
 
-            <div class="character-card">
+            <div class="character-card" role="button" tabindex="0" data-template="review-mrs-norris" aria-label="Leer reseña de Mrs. Norris">
               <div class="char-avatar-wrapper">
                 <img src="../img/mrs-norris.jpg" alt="Mrs. Norris" class="char-avatar">
               </div>
               <div class="char-info">
                 <h4>Mrs. Norris</h4>
                 <p class="char-role">La tía mezquina y manipuladora</p>
-                <p class="char-desc">[Reseña/opinión sobre Mrs. Norris...]</p>
+                <span class="read-review-cue">Leer reseña →</span>
               </div>
             </div>
 
-            <div class="character-card">
+            <div class="character-card" role="button" tabindex="0" data-template="review-tom" aria-label="Leer reseña de Tom Bertram">
               <div class="char-avatar-wrapper">
                 <img src="../img/tom-bertram.jpg" alt="Tom Bertram" class="char-avatar">
               </div>
               <div class="char-info">
                 <h4>Tom Bertram</h4>
                 <p class="char-role">El primogénito irresponsable</p>
-                <p class="char-desc">[Reseña/opinión sobre Tom...]</p>
+                <span class="read-review-cue">Leer reseña →</span>
               </div>
             </div>
 
-            <div class="character-card">
+            <div class="character-card" role="button" tabindex="0" data-template="review-maria" aria-label="Leer reseña de Maria Bertram">
               <div class="char-avatar-wrapper">
                 <img src="../img/maria-bertram.jpg" alt="Maria Bertram" class="char-avatar">
               </div>
               <div class="char-info">
                 <h4>Maria Bertram</h4>
                 <p class="char-role">La prima vanidosa</p>
-                <p class="char-desc">[Reseña/opinión sobre Maria...]</p>
+                <span class="read-review-cue">Leer reseña →</span>
               </div>
             </div>
           </div>
+
+          <!-- ==============================================================
+               CONTENIDO EDITABLE DE LAS RESEÑAS SECUNDARIAS (<template>)
+               Edita los párrafos dentro de cada template cuando quieras agregar
+               o actualizar la reseña de cada personaje (admite <p>, <em>, <strong>, etc.)
+               ============================================================== -->
+          <template id="review-henry">
+            <p>[Reseña/opinión sobre Henry...]</p>
+          </template>
+
+          <template id="review-mary">
+            <p>[Reseña/opinión sobre Mary...]</p>
+          </template>
+
+          <template id="review-sir-thomas">
+            <p>[Reseña/opinión sobre Sir Thomas...]</p>
+          </template>
+
+          <template id="review-lady-bertram">
+            <p>[Reseña/opinión sobre Lady Bertram...]</p>
+          </template>
+
+          <template id="review-mrs-norris">
+            <p>[Reseña/opinión sobre Mrs. Norris...]</p>
+          </template>
+
+          <template id="review-tom">
+            <p>[Reseña/opinión sobre Tom...]</p>
+          </template>
+
+          <template id="review-maria">
+            <p>[Reseña/opinión sobre Maria...]</p>
+          </template>
         </section>
 
         <!-- Citas Favoritas -->
@@ -328,12 +361,67 @@
 
   <!-- Modal 2: Relación Fanny & Edmund -->
   <div id="relationModal" class="modal-overlay">
-    <div class="modal-content">
+    <div class="modal-content relation-modal-content">
       <span id="closeRelationModal" class="modal-close">&times;</span>
-      <h3>El Vínculo: Fanny & Edmund ♥</h3>
+      <h3>Crónica de una Indignación: Fanny, Edmund y el Plato de Segunda Mesa ♥</h3>
       <div class="modal-body-text">
-        <p>[Escribe aquí tu análisis detallado sobre la relación entre Fanny y Edmund, sus dilemas morales, el desarrollo del afecto y cómo evoluciona a lo largo de la novela...]</p>
+        <p>
+          Estimado lector, si espera usted encontrar aquí un manifiesto hacia el amor, lo invito muy amablemente a que le dé clic a la X… porque aquí solo encontrará mis inconformidades (en su gran mayoría) con respecto a su relación, además de spoilers sobre el final que me da pereza programar para que no se vean. Debidamente advertido, continúo.
+        </p>
+
+        <p>
+          Esta reseña es una confrontación entre mis apuntes viejos y mi yo actual, como ya se habrán podido dar cuenta. Sin embargo, es curioso que, a diferencia de lo que ocurrió con Edmund, mi opinión sobre su relación con Fanny no ha cambiado demasiado. Sigue causándome una perturbación norteña, aunque actualmente tengo muchas más razones para cuestionarla… o bueno, más que razones, palabras para describir mi indignación.
+        </p>
+
+        <p>
+          Por un lado, tenemos a mi dulce Fanny, con sus tiernos sentimientos hacia Edmund, desarrollados de una manera bastante comprensible. Desde su infancia, él se convierte en una de sus principales fuentes de afecto, compañía y seguridad emocional. Es una de las pocas personas que muestran una preocupación genuina por ella, por lo que no debería resultar extraño que su cariño, acompañado de gratitud y admiración, termine adquiriendo una dimensión romántica. Pero esto también me lleva a una pregunta para la que aún no he encontrado respuesta: ¿Fanny estaba enamorada de Edmund o de lo que Edmund representaba para ella?
+        </p>
+
+        <p>
+          Luego está Edmund, quien durante gran parte de la novela percibe a Fanny como alguien a quien proteger y cuidar. Su afecto hacia ella me parece predominantemente fraternal y, precisamente por eso, me resulta tan poco creíble que sus sentimientos hayan pasado de la cuasi hermandad al amor romántico. Y no es porque lo considere imposible (¡miren a Fanny, por Dios!), sino porque narrativamente no encontré un espacio en el que sus sentimientos se desarrollaran hasta ese punto. Mi cerebro no logró comprender de dónde venía ese cambio tan abrupto. Estoy convencida de que habría disfrutado de su relación romántica si hubiera podido acompañar a Edmund en su proceso de enamoramiento… pero entonces probablemente la autora habría tenido que escribir otro libro.
+        </p>
+
+        <p>
+          Ahora bien, tengo la hipótesis de que la falta de desarrollo y ese “imagínense ustedes, lectores, que pasó mucho tiempo y entonces se enamoraron” (no es una cita textual, es un resumen de ese párrafo que me rompió el corazón, ja, ja, ja, ja) podrían funcionar como una sátira de las convenciones románticas. Pero no puedo asegurarlo, ya que durante mi lectura no percibí suficientes elementos que me llevaran a interpretarlo de esa manera… Es solo el deseo de mi corazón frente a una resolución que definitivamente me pareció apresurada.
+        </p>
+
+        <p>
+          En mis apuntes originales escribí que el final hacía ver a Fanny como un “plato de segunda mesa” … Aún lo pienso, quizá no tanto porque Edmund no pueda llegar a amarla genuinamente, sino porque la narración no me permite experimentar ese enamoramiento. Como lectora, me quedé con la sensación de que Fanny terminó siendo la opción que Edmund escogió luego de que la primera no funcionara. Y eso me da una rabia tremenda con el desgraciado ese.
+        </p>
+
+        <p>
+          Ahora bien, teniendo en cuenta la construcción de Fanny como personaje, me habría resultado mucho más interesante (y gratificante) que se quedara soltera, al menos con la posibilidad de encontrar posteriormente a alguien que la amara desde el principio (y no hablo de ti, Henry… fuck you). Para mí, ver que su realización personal no terminara dependiendo del matrimonio habría sido sublime. Imagínense una mujer que, pese a las circunstancias sociales y económicas de su época, pudiera alcanzar una existencia satisfactoria sin necesidad de encontrar una pareja… ¿Habrían censurado la novela? ¿La habrían condenado moralmente? ¿Quizá la habrían ridiculizado? Me gusta pensar que hoy en día esa Fanny sería un referente femenino.
+        </p>
+
+        <p>
+          Entiendo que Fanny quería estar con Edmund y que, en cierta medida, el final le permite conseguir aquello que siempre quiso… Edmund se convirtió en su premio, ja, ja, ja, ja. Admiro su capacidad de mantenerse fiel a sus propios sentimientos, pero eso no significa que, como lectora, no pueda desearle un desenlace diferente.
+        </p>
+
+        <p>
+          Pese a todo lo anterior, considero que durante buena parte de la novela ambos construyen un vínculo hermoso. Me gustaba la confianza que existía entre ellos, la compañía que se brindaban y la preocupación que manifestaban el uno por el otro. Era una relación que tenía valor por sí misma, sin necesidad de convertirse en un romance. Si el objetivo final siempre fue llevarla hacia allá, me habría gustado que esa transformación sentimental se desarrollara en ambos personajes… ¡Está narrada en tercera persona, por Dios! Había recursos narrativos para hacerlo. Austen nos pudo dar eso.
+        </p>
       </div>
+    </div>
+  </div>
+
+  <!-- Modal 3: Personajes Secundarios (Dinámico y Reutilizable) -->
+  <div id="characterModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="charModalTitle">
+    <div class="modal-content relation-modal-content character-modal-content">
+      <button type="button" id="closeCharacterModal" class="modal-close modal-close-btn" aria-label="Cerrar reseña">&times;</button>
+      
+      <div class="char-modal-header">
+        <div class="char-modal-avatar-wrapper">
+          <img id="charModalImg" src="" alt="" class="char-modal-avatar">
+        </div>
+        <div class="char-modal-titles">
+          <h3 id="charModalTitle"></h3>
+          <p id="charModalRole" class="char-modal-role"></p>
+        </div>
+      </div>
+
+      <hr class="char-modal-divider">
+
+      <div id="charModalBody" class="modal-body-text"></div>
     </div>
   </div>
 
@@ -342,6 +430,7 @@
   </footer>
 
   <script>
+    // Modal 1: Escala de Calificación
     const ratingModal = document.getElementById('ratingModal');
     const openRatingBtn = document.getElementById('openRatingModal');
     const closeRatingBtn = document.getElementById('closeRatingModal');
@@ -349,6 +438,7 @@
     openRatingBtn.onclick = () => ratingModal.style.display = 'flex';
     closeRatingBtn.onclick = () => ratingModal.style.display = 'none';
 
+    // Modal 2: Relación Fanny & Edmund
     const relationModal = document.getElementById('relationModal');
     const openRelationBtn = document.getElementById('openRelationModal');
     const closeRelationBtn = document.getElementById('closeRelationModal');
@@ -358,14 +448,81 @@
 
     openRelationBtn.onkeydown = (e) => {
       if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
         relationModal.style.display = 'flex';
       }
     };
 
-    window.onclick = (e) => { 
+    // Modal 3: Galería de Personajes Secundarios (Dinámico)
+    const characterModal = document.getElementById('characterModal');
+    const closeCharacterBtn = document.getElementById('closeCharacterModal');
+    const charModalImg = document.getElementById('charModalImg');
+    const charModalTitle = document.getElementById('charModalTitle');
+    const charModalRole = document.getElementById('charModalRole');
+    const charModalBody = document.getElementById('charModalBody');
+    const characterCards = document.querySelectorAll('.character-card[data-template]');
+    let lastFocusedCard = null;
+
+    function openCharacterModal(card) {
+      lastFocusedCard = card;
+
+      const img = card.querySelector('.char-avatar');
+      const name = card.querySelector('h4').textContent;
+      const role = card.querySelector('.char-role').textContent;
+      const templateId = card.getAttribute('data-template');
+      const template = document.getElementById(templateId);
+
+      charModalImg.src = img.getAttribute('src');
+      charModalImg.alt = img.getAttribute('alt');
+      charModalTitle.textContent = name;
+      charModalRole.textContent = role;
+
+      charModalBody.innerHTML = '';
+      if (template) {
+        charModalBody.appendChild(template.content.cloneNode(true));
+      }
+
+      const modalContent = characterModal.querySelector('.modal-content');
+      characterModal.style.display = 'flex';
+      document.body.style.overflow = 'hidden';
+      if (modalContent) modalContent.scrollTop = 0;
+      closeCharacterBtn.focus();
+    }
+
+    function closeCharacterModal() {
+      characterModal.style.display = 'none';
+      document.body.style.overflow = '';
+      if (lastFocusedCard) {
+        lastFocusedCard.focus();
+      }
+    }
+
+    characterCards.forEach((card) => {
+      card.addEventListener('click', () => openCharacterModal(card));
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openCharacterModal(card);
+        }
+      });
+    });
+
+    closeCharacterBtn.addEventListener('click', closeCharacterModal);
+
+    // Cierre general al hacer clic fuera de los modales o pulsar Escape
+    window.addEventListener('click', (e) => {
       if (e.target === ratingModal) ratingModal.style.display = 'none';
       if (e.target === relationModal) relationModal.style.display = 'none';
-    };
+      if (e.target === characterModal) closeCharacterModal();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (characterModal.style.display === 'flex') closeCharacterModal();
+        if (ratingModal.style.display === 'flex') ratingModal.style.display = 'none';
+        if (relationModal.style.display === 'flex') relationModal.style.display = 'none';
+      }
+    });
   </script>
 </body>
 </html>
